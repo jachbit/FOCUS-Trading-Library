@@ -1,0 +1,10 @@
+# PC only
+books/
+books_local.js
+backups/
+*.pdf
+# credentials never belong here
+.env
+*.token
+schwab_token.json
+tastytrade_token.json
